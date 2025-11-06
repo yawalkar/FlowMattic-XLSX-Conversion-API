@@ -47,7 +47,7 @@ Add two parameters:
 1. **Parameter 1:**
    - Key: `file_url`
    - Value: Your XLSX file URL (can be a dynamic value from previous steps)
-   - Example: `https://yourdomain.com/wp-content/uploads/2024/09/yourfile.xlsx`
+   - Example: `https://domain.com/files/data.xlsx`
 
 2. **Parameter 2:**
    - Key: `conversion_type`
@@ -65,7 +65,7 @@ Select: **Pass as it is**
 Function Name: flowmattic_convert_xlsx
 
 Function Parameters:
-- file_url: https://darsaludips.com.co/wp-content/uploads/2024/09/Urgencias.xlsx
+- file_url: https://domain.com/files/data.xlsx
 - conversion_type: csv
 ```
 
@@ -193,3 +193,6 @@ This plugin is provided as-is for use with FlowMattic workflows.
 Built with:
 - [PHPSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)
 - [ZipStream-PHP](https://github.com/maennchen/ZipStream-PHP)
+
+Built For:
+- [FlowMattic](https://flowmattic.com)
